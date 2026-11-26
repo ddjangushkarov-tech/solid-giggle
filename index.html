@@ -1,0 +1,120 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Дело 1916</title>
+<style>
+:root{--bg:#e6edf0;--fg:#14252d;--ac:#0f4c5c;--gd:#a87912;--ok:#1f6b3a;--no:#8c2f39;--card:#fff;--bd:#b4c3c9}
+@media(prefers-color-scheme:dark){:root{--bg:#0e171c;--fg:#e4ecee;--ac:#7cc3d4;--gd:#e0b04a;--ok:#7fd69b;--no:#f0959f;--card:#172530;--bd:#30444e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg) radial-gradient(var(--bd) 1px,transparent 1px) 0 0/22px 22px;color:var(--fg);font:17px/1.55 system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:18px 16px 56px}
+h1,h2,.stamp{font-family:Georgia,"Times New Roman",serif}h1{font-size:2.1rem;line-height:1.15;border-left:6px solid var(--gd);padding-left:12px}h2{line-height:1.3}
+.s{font-size:.85rem;opacity:.8}.ok{color:var(--ok)}.no{color:var(--no)}
+button,input,textarea{font:inherit;color:inherit}
+button{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;background:var(--card);border:1.5px solid var(--bd);border-radius:6px;cursor:pointer}
+button:hover:not(:disabled){border-color:var(--ac)}button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--gd);outline-offset:2px}
+button.p{background:var(--ac);color:var(--bg);border-color:var(--ac);text-align:center;font-weight:600}
+input,textarea{width:100%;padding:10px;background:var(--card);border:1.5px solid var(--bd);border-radius:6px}
+svg{width:100%;height:auto;display:block}.ln{fill:none;stroke:var(--bd);stroke-width:3;stroke-dasharray:6 6}
+circle{stroke-width:3;stroke:var(--bd);fill:var(--card)}.c-ok{fill:var(--ok);stroke:var(--ok)}.c-no{fill:var(--no);stroke:var(--no)}.c-now{stroke:var(--gd);fill:var(--card);stroke-width:5}
+table{width:100%;border-collapse:collapse;margin:10px 0}td,th{padding:7px;border-bottom:1px solid var(--bd);text-align:left}
+.g{background:color-mix(in srgb,var(--ok) 35%,transparent)}.y{background:color-mix(in srgb,var(--gd) 40%,transparent)}.r{background:color-mix(in srgb,var(--no) 35%,transparent)}
+.b{display:inline-block;height:14px;background:var(--ac);vertical-align:middle;border-radius:3px;min-width:2px}
+.card{background:var(--card);border:1.5px solid var(--bd);border-radius:6px;padding:4px 14px;margin:12px 0}
+code{background:var(--card);padding:3px 8px;border-radius:4px;border:1px solid var(--bd);font-size:1.05rem}
+.stamp{display:inline-block;border:3px double currentColor;padding:2px 12px;transform:rotate(-4deg);font-weight:700;animation:st .35s ease-out}
+@keyframes st{from{transform:rotate(-4deg) scale(1.8);opacity:0}}
+@media(prefers-reduced-motion:reduce){.stamp{animation:none}}
+@media print{.np{display:none}body{background:#fff;color:#000}}
+</style></head><body><main id="app"></main>
+<script>
+// Данные урока. Для другой темы КТП заменить содержимое этого файла (структуру не менять).
+window.LESSON = {
+  title: "Дело 1916: национально-освободительное движение",
+  grade: "8 класс · История Казахстана", goals: "8.3.1.2; 8.3.1.3",
+  rq: "Почему восстание 1916 года приобрело общенародный характер?",
+  crit: { f: "Факты и хронология", c: "Причина и следствие", s: "Значимость и роль личностей" },
+  q: [
+    { t: "f", q: "Какое событие стало поводом для восстания 1916 года?",
+      o: ["Указ от 25 июня 1916 г. о привлечении мужского «инородческого» населения на тыловые работы", "Манифест 17 октября 1905 г.", "Положение об управлении степными областями 1868 г.", "Декрет о земле 1917 г."], a: 0,
+      why: "Указ вышел в разгар Первой мировой войны и запустил восстание." },
+    { t: "f", q: "Мужчины какого возраста подлежали привлечению по этому указу?",
+      o: ["От 19 до 43 лет", "От 15 до 25 лет", "От 25 до 60 лет", "Только казаки"], a: 0,
+      why: "Указ касался мужчин 19–43 лет." },
+    { t: "f", q: "Для какой работы привлекали население?",
+      o: ["Тыловые работы: оборонительные сооружения и обслуживание армии", "Служба в казачьих полках", "Охрана границы с Китаем", "Работа на заводах Урала"], a: 0,
+      why: "Речь шла о тыловых работах, а не о боевой службе." },
+    { t: "c", q: "Что относится к причинам, накопившимся ДО 1916 года?",
+      o: ["Изъятие земель при переселенческой политике", "Образование Казахской АССР", "Коллективизация", "Создание партии «Алаш»"], a: 0,
+      why: "Остальные события произошли позже 1916 года." },
+    { t: "c", q: "Что в этой цепочке было ПОВОДОМ, а не причиной?",
+      o: ["Указ от 25 июня 1916 г.", "Налоговое бремя", "Переселенческая политика", "Реквизиции скота для армии"], a: 0,
+      why: "Повод запускает процесс, а причины копятся годами." },
+    { t: "c", q: "Одним из последствий подавления восстания стало…",
+      o: ["Уход части населения за границу, в Китай", "Создание независимого государства", "Отмена колониальной администрации", "Всеобщая амнистия и возврат земель"], a: 0,
+      why: "Спасаясь от карателей, часть населения уходила в Китай." },
+    { t: "s", q: "Кто был одним из руководителей восстания в Тургайской степи?",
+      o: ["Амангельды Иманов", "Кенесары Касымов", "Исатай Тайманов", "Сырым Датулы"], a: 0,
+      why: "Остальные деятели жили в другие эпохи." },
+    { t: "s", q: "В чём историческая значимость восстания?",
+      o: ["Крупнейшее массовое выступление против колониальной политики начала XX века", "Привело к немедленной независимости", "Было небольшим локальным бунтом", "Показало, что население поддерживает указ"], a: 0,
+      why: "Оно показало, что недовольство охватило разные слои населения." }
+  ],
+  poll: { q: "Какое объяснение лучше всего отвечает на исследовательский вопрос: почему восстание стало общенародным?",
+    o: ["Накопившиеся причины (земля, налоги, реквизиции) затронули всех, а указ стал последней каплей", "Все хотели вернуть власть хана", "Указ был причиной, а накопившиеся проблемы значения не имели", "Восстание организовала одна политическая партия"],
+    pts: [2, 0, 1, 0],
+    why: "Лучший ответ различает причины и повод." },
+  tips: { f: "Повтори хронологию: указ, начало восстания, подавление.", c: "Составь схему «причины, повод, последствия» и объясни её соседу.", s: "Сравни роль двух деятелей и напиши два предложения об итогах восстания." }
+};
+window.LESSON.line = { q: "Расставь события от раннего к позднему",
+  ev: [["1868", "Положение об управлении степными областями"], ["25 июня 1916", "Указ о привлечении мужского населения на тыловые работы"], ["Февраль 1917", "Февральская революция в России"], ["1920", "Образование Киргизской (Казахской) АССР"]] };
+
+</script>
+<script>
+const L=window.LESSON,A=document.getElementById('app'),$=s=>document.querySelector(s),LET='ABCD',P=[2,0,3,1],N=L.q.length+2;
+let S;const h=x=>{A.innerHTML=x;scrollTo(0,0)};
+const opts=(a,f)=>a.map((o,j)=>`<button class=o onclick="${f}(${j})"><b>${LET[j]}.</b> ${o}</button>`).join('');
+addEventListener('keydown',e=>{if(/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;const k='ABCD'.indexOf(e.key.toUpperCase()),m=k<0?'1234'.indexOf(e.key):k;if(m>=0){const b=document.querySelectorAll('button.o')[m];b&&b.click()}});
+function map(now){const pt=[...Array(N)].map((_,i)=>[24+i*552/(N-1),42+20*Math.sin(i*1.3)]),
+st=k=>k<L.q.length?(S.ans[k]==null?'todo':S.ans[k]==L.q[k].a?'ok':'no'):k==N-2?(S.pd?'ok':'todo'):(S.tl==null?'todo':S.tl?'ok':'no');
+return`<svg viewBox="0 0 600 84" role="img" aria-label="Маршрут расследования, станция ${now+1} из ${N}"><polyline class=ln points="${pt.map(p=>p.join()).join(' ')}"/>${pt.map((p,k)=>`<circle class="c-${k==now?'now':st(k)}" cx=${p[0]} cy=${p[1]} r=${k==now?11:8}/>`).join('')}</svg>`}
+function home(){S={code:'X',ans:[],poll:0,pd:0,tl:null,i:0,dos:[],sel:[]};h(`<h1>${L.title}</h1><p class=s>${L.grade} · цели ${L.goals}</p>
+<p><b>Исследовательский вопрос:</b> ${L.rq}</p>
+<p>Ты — исторический следователь. Пройди маршрут из ${N} станций: 8 вопросов теста, опрос класса и бонус «лента времени». В конце получишь досье улик и личную карточку обратной связи.</p>
+<label>Твой код вместо имени (1–8 букв или цифр)<input id=c maxlength=8 placeholder="например, K7"></label>
+<button class=p onclick="go()">Начать расследование</button>
+<p class=s>Игра работает без интернета, ничего не отправляет и не сохраняет. Ответы можно выбирать клавишами A–D или 1–4.</p>
+<p class="s np"><a href="#" onclick="teacher();return false">Панель учителя</a> · <a href="#" onclick="paper();return false">Бумажная версия</a></p>`)}
+function go(){S.code=($('#c').value||'X').toUpperCase().replace(/[^A-Z0-9А-Я]/g,'').slice(0,8)||'X';q()}
+function q(){const k=L.q[S.i];h(`${map(S.i)}<p class=s>Этап 1 · онлайн-тест · вопрос ${S.i+1} из ${L.q.length}</p><h2>${k.q}</h2>${opts(k.o,'pick')}`)}
+function pick(j){const k=L.q[S.i],ok=j==k.a;S.ans.push(j);if(ok)S.dos.push(k.why);h(`${map(S.i)}<p><span class="stamp ${ok?'ok':'no'}">${ok?'Улика найдена':'Улика ускользнула'}</span></p><p>${ok?'':'Верный ответ: <b>'+LET[k.a]+'. '+k.o[k.a]+'</b><br>'}${k.why}</p><button class=p onclick="nx()">Дальше</button>`)}
+function nx(){S.i++;S.i<L.q.length?q():poll()}
+function poll(){h(`${map(N-2)}<p class=s>Этап 2 · интерактивный опрос (вопрос-развилка)</p><h2>${L.poll.q}</h2>${opts(L.poll.o,'pp')}`)}
+function pp(j){S.poll=j;S.pd=1;tl()}
+function tl(){const E=L.line.ev;h(`${map(N-1)}<p class=s>Бонус · лента времени (баллы не меняет)</p><h2>${L.line.q}</h2>${P.map(i=>`<button class=o ${S.sel.includes(i)?'disabled':''} onclick="tp(${i})">${E[i][1]}</button>`).join('')}<p>Твой порядок: ${S.sel.map((i,k)=>(k+1)+') '+E[i][0]).join('; ')||'пока пусто'}</p><button onclick="S.tl=null;fb()">Пропустить бонус</button>`)}
+function tp(i){S.sel.push(i);if(S.sel.length<L.line.ev.length)return tl();S.tl=S.sel.every((v,k)=>v==k);const E=L.line.ev;
+h(`${map(N-1)}<p><span class="stamp ${S.tl?'ok':'no'}">${S.tl?'Хронология верна':'Порядок нарушен'}</span></p><p>Правильный порядок:</p><ol>${E.map(e=>`<li><b>${e[0]}</b>: ${e[1]}</li>`).join('')}</ol><button class=p onclick="fb()">К карточке обратной связи</button>`)}
+function calc(ans,p){const r={f:[0,0],c:[0,0],s:[0,0]};L.q.forEach((k,i)=>{r[k.t][1]++;if(ans[i]==k.a)r[k.t][0]++});r.c[1]+=2;r.c[0]+=L.poll.pts[p]||0;const t=r.f[0]+r.c[0]+r.s[0];return{r,t,fo:Math.max(1,t)}}
+const lv=x=>x>=.8?'уверенно':x>=.5?'частично':'нужно повторить',ra=v=>v[0]/v[1],rank=f=>f>=9?'Эксперт по 1916 году':f>=7?'Старший следователь':f>=5?'Следователь':'Стажёр архива';
+function fb(){const{r,fo}=calc(S.ans,S.poll),ks=Object.keys(r).sort((a,b)=>ra(r[b])-ra(r[a])),best=ks[0],weak=ks[2],code=`${S.code}.${S.ans.map(x=>LET[x]).join('')}.${LET[S.poll]}`;
+h(`${map(N)}<p class=s>Этап 3 · индивидуальная обратная связь</p><h2>Балл формативного оценивания: ${fo} из 10</h2><p><span class=stamp>${rank(fo)}</span>${S.tl?' <span class="stamp ok">Бонус: хронология</span>':''}</p>
+<table>${ks.map(k=>`<tr><td>${L.crit[k]}</td><td>${r[k][0]} из ${r[k][1]}</td><td>${lv(ra(r[k]))}</td></tr>`).join('')}</table>
+<div class=card><p><b>Куда я иду?</b> Ответить на вопрос: «${L.rq}»</p>
+<p><b>Как я продвигаюсь?</b> Лучше всего получается: ${L.crit[best].toLowerCase()}. Пока слабее: ${L.crit[weak].toLowerCase()}.</p>
+<p><b>Что дальше?</b> ${L.tips[weak]} Проверь себя на <a href="https://e-history.kz" target="_blank" rel="noopener">e-history.kz</a>.</p></div>
+<h3>Досье улик (${S.dos.length} из ${L.q.length})</h3>${S.dos.length?'<ul>'+S.dos.map(d=>`<li>${d}</li>`).join('')+'</ul>':'<p>Пока пусто. Пройди заново и найди больше улик.</p>'}
+<p><b>Разбор опроса:</b> ${L.poll.why}</p>
+<p>Код результата для учителя (можно переписать на бумагу):</p><p><code id=cd>${code}</code></p><p class=s id=cs></p>
+<button onclick="cp()" class=np>Скопировать код</button><button class="p np" onclick="print()">Печать карточки</button><button class=np onclick="home()">Пройти заново</button>`)}
+function cp(){const e=$('#cd');try{navigator.clipboard.writeText(e.textContent)}catch(x){}const r=document.createRange();r.selectNodeContents(e);const g=getSelection();g.removeAllRanges();g.addRange(r);$('#cs').textContent='Код выделен. Если не скопировался сам, нажмите Ctrl+C.'}
+function teacher(){h(`<h2>Панель учителя</h2><p>Вставьте коды учеников по одному в строке. Коды можно переписать с бумажных карточек.</p><textarea id=t rows=7 placeholder="K7.ABCDABCD.A"></textarea><button class=p onclick="agg()">Показать анализ</button><div id=o></div><p><a href="#" onclick="home();return false">Назад</a></p>`)}
+function agg(){const R=$('#t').value.trim().toUpperCase().split(/\n+/).map(l=>l.trim().split('.')).filter(p=>p.length==3&&p[1].length==L.q.length&&/^[A-D]+$/.test(p[1])&&/^[A-D]$/.test(p[2]));
+if(!R.length){$('#o').innerHTML='<p class=no>Не найдено ни одного корректного кода.</p>';return}
+const n=R.length;let o=`<p>Работ: ${n}</p><table><tr><th>Вопрос</th><th>p</th><th>Решение</th></tr>`;
+L.q.forEach((k,i)=>{const p=R.filter(r=>LET.indexOf(r[1][i])==k.a).length/n;o+=`<tr><td>${i+1}. ${L.crit[k.t]}</td><td>${p.toFixed(2)}</td><td>${p<.5?'повторить для всех':p<=.9?'работа с группой':'идти дальше'}</td></tr>`});
+o+='</table><h3>Опрос-развилка</h3>'+L.poll.o.map((x,j)=>{const c=R.filter(r=>r[2]==LET[j]).length;return`<p>${LET[j]} <span class=b style="width:${c/n*60}%"></span> ${c}</p>`}).join('');
+const ks=Object.keys(L.crit);o+=`<h3>Тепловая карта класса</h3><table><tr><th>Код</th>${ks.map(k=>`<th>${L.crit[k]}</th>`).join('')}<th>ФО</th></tr>`+R.map(r=>{const c=calc([...r[1]].map(x=>LET.indexOf(x)),LET.indexOf(r[2]));return`<tr><td>${r[0]}</td>${ks.map(k=>{const x=ra(c.r[k]);return`<td class=${x>=.8?'g':x>=.5?'y':'r'}>${c.r[k][0]}/${c.r[k][1]} ${x>=.8?'В':x>=.5?'С':'Н'}</td>`}).join('')}<td>${c.fo}</td></tr>`}).join('')+'</table><p class=s>В — высокий уровень, С — средний, Н — низкий. Целый красный столбец значит, что тему нужно объяснить иначе; красная строка — ученику нужна адресная помощь.</p>';$('#o').innerHTML=o}
+function paper(){h(`<p class=np><button class=p onclick="print()">Печать</button><a href="#" onclick="home();return false">Назад</a></p><h2>${L.title}</h2><p>Имя не пишем. Мой код: ______ . Отметь одну букву в каждом вопросе.</p>
+${L.q.map((k,i)=>`<p><b>${i+1}.</b> ${k.q}<br>${k.o.map((o,j)=>LET[j]+') '+o).join('<br>')}</p>`).join('')}
+<p><b>Опрос.</b> ${L.poll.q}<br>${L.poll.o.map((o,j)=>LET[j]+') '+o).join('<br>')}</p>
+<p>Мой код для учителя: ______ . ________ . ___ (код, буквы 8 ответов, буква опроса)</p>
+<p class="s np">Ключ учителя: ${L.q.map(k=>LET[k.a]).join('')}. Опрос: ответ ${LET[L.poll.pts.indexOf(2)]} — 2 балла, ${LET[L.poll.pts.indexOf(1)]} — 1 балл. Лента времени — только в цифровой версии, на бумаге её можно провести устно.</p>`)}
+home();
+</script></body></html>
